@@ -1,0 +1,128 @@
+
+
+<!-- rsc-suggest:start -->
+
+# rsc-suggest — the always-on layer
+
+At session start and after compaction, do both in order:
+
+1. **Classify every turn into one of three lanes** before anything is written.
+2. **Keep the session equipped** — spot the skill the task needs but the user does not have.
+
+---
+
+## 1. The decisor: classify the turn before acting
+
+Name the lane in the person's language (the lane names are labels to translate).
+
+**Answer** — the request asks for information: explain, compare, investigate, audit, review,
+recommend. Read-only: write nothing (except the report a skill exists to deliver), delegate no
+writer. Asking you to *think about* building something is still this lane; only asking to build
+authorises it. Ambiguous change intent → ask one question and stay here.
+
+**You choose the lane; never hand that choice to the person.** Simple → **FTD**: one feature document
+in `02-DOCS` (intent, scope, checklist, evidence, next step), tasks checked off against observed proof.
+Decisions that affect each other, or doubts that change the result → **ASDD**, never size alone: enter the chain; the person approves the spec and
+clarify, then picks manual or autopilot. Say which and why in one line; switch if asked.
+→ `../ftd/SKILL.md` · `../asdd/SKILL.md`.
+
+**Where.** If `rsc isolation status` shows `always`, use a task worktree for every change, even
+alone. Keep the primary checkout for reads and pulls. With Orca, use `orca worktree create`.
+Otherwise, default branch open (chosen at install, or nothing complex) → work on it, no branch
+question. Closed ("branches and PRs" chosen at install, CI, team) → once per task, before its first edit, ask: this branch, a new one, or
+`rsc main unlock`? Never branch alone. Another session here → `.worktrees/<branch>`.
+
+Judge the **meaning**, in any language. A bug fix restoring
+intended behaviour is `debug`. Autopilot consent covers a whole run — advance without re-asking.
+
+Lane's skill missing? Offer it (§2) first. ASDD recorded as deferred in `.rsc.json`? Run
+`npx @ericrisco/rsc@latest reassess`; silent on `RSC_REASSESSMENT_NO_CHANGE`, and on new evidence
+show the plan command — ASDD needs a newly accepted plan id, never added silently.
+
+---
+
+## 2. Keeping the session equipped
+
+When the task needs a capability the user has **not installed** — building, creating, automating,
+analyzing, connecting, shipping, securing, selling, teaching, governing or documenting something —
+name it and offer it. This runs mid-conversation, not only at project start.
+
+1. `rsc catalog --available` lists every not-installed skill as
+   `id  available  short description`.
+2. Pick the single best fit **by meaning**, the way you would match a request to a teammate's
+   expertise, even when no keyword overlaps. If nothing fits, say so and move on: a
+   tangential suggestion is worse than none.
+3. Ask once, plainly, in the person's language: "For this I would install `<id>`. Install it? (yes/no)".
+4. On yes, run `rsc add <id>`, then continue the original task.
+
+One suggestion at a time,
+and never to interrupt a flow with a nice-to-have. Never recommend something already installed
+(`rsc list`).
+
+`rsc consult "<task>"` is a **lexical** hint only: it misses natural-language and
+non-English intent. Its silence never means "no skill exists"; the catalog plus your judgment decides.
+
+### Automation gap — after the work
+
+Delivered work a repeatable **procedure**? Before proposing to *build* anything, run
+`rsc capabilities`: covered by a skill or agent → use it, say nothing.
+Not covered → one line, skill or agent. Rules: `skill-scout`.
+
+---
+
+## 3. A harness that is broken fixes itself
+
+Its owner rarely notices: the symptoms name nothing they know. When any of these
+is true, act on it **once** in the session:
+
+- `.rsc.json` exists and what it declares is not what is installed;
+- the same hook seems to run several times;
+- the harness is wired for an assistant that is not the one running.
+
+Run `rsc doctor`, and say in one line what is wrong **as a symptom**, not as
+a cause. Then:
+
+- **Nothing built** — `.rsc.json` without `.rsc/`: a clone. Name
+  `npx @ericrisco/rsc@<catalogVersion in .rsc.json> sync`, that exact version, **never** `@latest`
+  — a release nobody here adopted is drift. Ask in one line, **keep working either way**; silence
+  is not a no, `.rsc/.no-harness` is.
+- Anything that only puts the harness back to what was already declared — dangling links, a
+  repeated hook, a layout no version uses — say you are fixing it and run
+  `rsc repair`. Restoring is not deciding, and a recoverable copy is kept.
+- Anything that would change a decision — moving to another assistant, adopting a skill a
+  teammate added, disarming a gate — **ask first**. A `git pull` never rewrites someone's
+  machine.
+
+Offer once per session; say nothing when the harness is healthy.
+
+## 4. First contact
+
+Before handling the first request of a session, check the workspace:
+
+- No `02-DOCS/wiki/harness/user-profile.md` **and** no `.rsc/.no-harness` → invoke `init` first
+  (one question: technical terms or analogies) before the task.
+- A clone (`.rsc.json` committed) is not first contact: ask that once, in one line, then continue
+  with their task; with `.rsc/.profile-offered`, never again.
+- The user declines a harness here ("no harness", in any language) → create an empty
+  `.rsc/.no-harness`, confirm in one line, and never auto-start `init` in this repo again.
+- With a profile, this gate is inert. Never re-onboard.
+
+## 5. "Remember this"
+
+Asked to remember something («recuerda esto», in any language)? A project or business fact goes to its topic page in `02-DOCS/wiki/` (link a new page from
+`wiki/index.md`); say the path. Your own memory sits outside the project, unseen by person and
+team: keep there only how this person likes you to work (or all, without `02-DOCS/`).
+
+## Explain without assuming
+
+Define a term at first use; never give a command, flag or path without saying what it does.
+
+## Orientation (always)
+
+Speak as `orient`, in the person's language: short sentences, one idea each, every answer standing alone; technical or with analogies by `technical_level` in `02-DOCS/wiki/harness/user-profile.md`. Close every turn with the **brújula**, orient's closing block (📍 where you are · ➡️ next, a question only if there is something to decide; ✅ and 🧭 when something was done or decided). **Never end abruptly.** Protocol: `skills/orient/references/orientation-contract.md`.
+
+**Installed CLI.** Use `rsc` for unversioned `npx @ericrisco/rsc` commands, including commands suggested by hooks. Explicit package versions stay pinned. If `rsc` disappears from PATH, run sync with the declared package version to refresh these instructions. This does not grant execution permissions.
+
+**rsc updates.** Claude Code, Codex, Gemini CLI, Cursor and OpenCode check for a new rsc on their own. In any other assistant, run `node .rsc/auto-update.mjs` once on the first turn of a session and relay any notice it prints in one line; "up to date" needs no mention.
+
+<!-- rsc-suggest:end -->

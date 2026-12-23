@@ -1,0 +1,270 @@
+{
+  "skills": {
+    "analyze": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\analyze"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\analyze"
+    },
+    "asdd": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\asdd"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\asdd"
+    },
+    "automation-strategy": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\automation-strategy"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\automation-strategy"
+    },
+    "clarify": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\clarify"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\clarify"
+    },
+    "connect-tool": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\connect-tool"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\connect-tool"
+    },
+    "constitution": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\constitution"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\constitution"
+    },
+    "debug": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\debug"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\debug"
+    },
+    "decision-challenge": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\decision-challenge"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\decision-challenge"
+    },
+    "deprecation": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\deprecation"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\deprecation"
+    },
+    "design": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\design"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\design"
+    },
+    "fable-operator": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\fable-operator"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\fable-operator"
+    },
+    "ftd": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\ftd"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\ftd"
+    },
+    "harness": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\harness"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\harness"
+    },
+    "idea-refinement": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\idea-refinement"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\idea-refinement"
+    },
+    "implement": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\implement"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\implement"
+    },
+    "init": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\init"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\init"
+    },
+    "orient": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\orient"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\orient"
+    },
+    "parallel": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\parallel"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\parallel"
+    },
+    "plan": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\plan"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\plan"
+    },
+    "review": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\review"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\review"
+    },
+    "sdd-init": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\sdd-init"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\sdd-init"
+    },
+    "security-audit": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\security-audit"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\security-audit"
+    },
+    "ship": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\ship"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\ship"
+    },
+    "simplify-code": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\simplify-code"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\simplify-code"
+    },
+    "source-grounded-development": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\source-grounded-development"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\source-grounded-development"
+    },
+    "specify": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\specify"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\specify"
+    },
+    "suggest": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\suggest"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\suggest"
+    },
+    "tasks": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\tasks"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\tasks"
+    },
+    "tidy": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\tidy"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\tidy"
+    },
+    "unslop": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\unslop"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\unslop"
+    },
+    "ux": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\ux"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\ux"
+    },
+    "verify": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\verify"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\verify"
+    },
+    "worktrees": {
+      "files": [
+        "C:\\Users\\lporfiri\\rsc\\.opencode\\rsc\\worktrees"
+      ],
+      "base": "C:\\Users\\lporfiri\\rsc\\.rsc\\skills\\worktrees"
+    }
+  },
+  "agents": [
+    "developer",
+    "finding-verifier",
+    "refuter-correctness",
+    "refuter-security",
+    "refuter-tests"
+  ],
+  "agentCollisions": [],
+  "agentsKept": [],
+  "explicitAgents": [],
+  "memory": {
+    "mode": "full",
+    "reason": "wired",
+    "paths": [
+      "C:\\Users\\lporfiri\\rsc\\.rsc\\session-memory-core.mjs",
+      "C:\\Users\\lporfiri\\rsc\\.rsc\\session-memory-adapter.mjs",
+      "C:\\Users\\lporfiri\\rsc\\.rsc\\session-memory.mjs",
+      "C:\\Users\\lporfiri\\rsc\\.opencode\\plugins\\rsc-memory.js"
+    ]
+  },
+  "update": {
+    "mode": "hook"
+  },
+  "knowledge": {
+    "mode": "wired",
+    "reason": null,
+    "paths": [
+      "C:\\Users\\lporfiri\\rsc\\.rsc\\knowledge-sync.mjs",
+      "C:\\Users\\lporfiri\\rsc\\.rsc\\trunk-policy.mjs",
+      "C:\\Users\\lporfiri\\rsc\\.opencode\\plugins\\rsc-knowledge.js"
+    ]
+  },
+  "gitPermissions": {
+    "mode": "wired",
+    "path": "C:\\Users\\lporfiri\\rsc\\opencode.json",
+    "format": "v1"
+  },
+  "policy": {
+    "baseAgents": true,
+    "alwaysOn": true,
+    "codeHooks": true,
+    "dangerGuard": true,
+    "laneGate": true,
+    "gitmojiGuard": false,
+    "memory": true,
+    "context7": false
+  },
+  "commands": [
+    "analyze",
+    "checkpoint",
+    "clarify",
+    "debug",
+    "harness-audit",
+    "implement",
+    "learn",
+    "plan",
+    "refactor-clean",
+    "resume-session",
+    "review",
+    "save-session",
+    "security-audit",
+    "ship",
+    "specify",
+    "tasks",
+    "verify"
+  ],
+  "commandCollisions": [],
+  "version": "5.1.1"
+}

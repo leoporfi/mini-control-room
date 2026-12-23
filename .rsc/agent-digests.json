@@ -1,0 +1,7 @@
+{
+  ".opencode/agents/developer.md": "f4dc18be6aedc63270f4d5afd6949bf482902688036732c95117e4b8c4709cac",
+  ".opencode/agents/finding-verifier.md": "3fee781b01c4f6c84aa33d012f797157f1943eceaae7041aa61490c88e691db1",
+  ".opencode/agents/refuter-correctness.md": "63214ae15660d8f62daf1042847396678f24c7e0fcce26edbcd3e2aa1f00f53f",
+  ".opencode/agents/refuter-security.md": "6ef64dc74f107d80da1e3a1474070d7a9cc1935549fa1c201978d095486f2e64",
+  ".opencode/agents/refuter-tests.md": "13782f354a381ef78431ff68e61f39e1a62117be876cdef35a08d66d275c7f17"
+}
