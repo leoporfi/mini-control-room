@@ -66,13 +66,16 @@ def get_session() -> Session:
 # ---------------------------------------------------------------------------
 
 class ConnectionManager:
-    """Almacena las conexiones WebSocket activas por agent_id."""
+    """Almacena las conexiones WebSocket activas por agent_id.
+
+    Nota: el accept() se hace UNA sola vez en el endpoint; aquí solo
+    registramos la conexión ya aceptada.
+    """
 
     def __init__(self) -> None:
         self.active: Dict[str, WebSocket] = {}
 
-    async def connect(self, agent_id: str, websocket: WebSocket) -> None:
-        await websocket.accept()
+    def register(self, agent_id: str, websocket: WebSocket) -> None:
         self.active[agent_id] = websocket
 
     def disconnect(self, agent_id: str) -> None:
@@ -238,7 +241,7 @@ async def websocket_agent(websocket: WebSocket) -> None:
             if msg_type == "register":
                 register = WSRegister(**data)
                 agent_id = register.agent_id
-                await manager.connect(agent_id, websocket)
+                manager.register(agent_id, websocket)
                 # Echo de confirmación
                 await manager.send_personal(
                     agent_id,
@@ -249,7 +252,7 @@ async def websocket_agent(websocket: WebSocket) -> None:
                 heartbeat = WSHeartbeat(**data)
                 agent_id = heartbeat.agent_id
                 if agent_id not in manager.active:
-                    await manager.connect(agent_id, websocket)
+                    manager.register(agent_id, websocket)
 
             elif msg_type == "job_log":
                 log = WSJobLog(**data)

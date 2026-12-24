@@ -131,7 +131,25 @@ Endpoints disponibles (MVP-02):
 
 Documentación automática: http://localhost:8000/docs (Swagger/OpenAPI)
 
-> **Nota:** El código funcional del Control Room llega en MVP-02. El Bot Agent se implementa en MVP-03.
+### Bot Agent (en otra terminal)
+
+```bash
+# Conecta al Control Room (ws://localhost:8000/ws/agent por defecto)
+# Cada 15s envía heartbeat (estado + CPU/RAM vía psutil)
+uv run python -m bot_agent.agent
+```
+
+Al recibir `run_job`, ejecuta el bot en un subproceso aislado con timeout,
+transmite `job_log` (stdout/stderr línea a línea) y cierra con `job_result`
+(`SUCCEEDED` / `FAILED` / `TIMEOUT` / `CANCELLED`). Si pierde la conexión,
+reintenta con backoff exponencial.
+
+### Bots de demostración
+
+| Bot | Comportamiento | Uso en la demo |
+|-----|----------------|----------------|
+| `bots_demo/hello_bot` | Procesa y termina con exit 0 | Corrida exitosa |
+| `bots_demo/fail_bot` | `{"modo": "fail"}` falla con exit 1; `{"modo": "timeout"}` cuelga | Fallo con alerta / timeout |
 
 ---
 

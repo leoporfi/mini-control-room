@@ -37,6 +37,9 @@ logs/
 *.sqlite
 *.sqlite3
 
+# Runtime del Bot Agent (bots ejecutados)
+bots_workspace/
+
 # Local config (nunca commitear)
 .env
 .env.local
