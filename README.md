@@ -100,25 +100,38 @@ Ejemplo `run_job`:
 
 ## Cómo levantar (desarrollo)
 
+Este proyecto usa **uv** como gestor de paquetes de Python.
+
 ```bash
 # 1. Copia .env.example a .env y ajusta valores
 cp .env.example .env
 
-# 2. Crea y activa venv
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+# 2. Levanta Control Room (FastAPI + SQLite)
+uv run uvicorn control_room.app.main:app --reload --port 8000
 
-# 3. Instala dependencias (cuando existan requirements.txt)
-pip install -r requirements.txt
+# 3. Prueba el endpoint de salud
+curl http://localhost:8000/health
 
-# 4. Levanta Control Room (cuando exista main.py)
-uvicorn control_room.app.main:app --reload --port 8000
-
-# 5. En otra terminal, levanta Bot Agent (cuando exista agent.py)
-python -m bot_agent.agent
+# 4. En otra terminal, levanta Bot Agent (cuando exista agent.py - MVP-03)
+uv run python -m bot_agent.agent
 ```
 
-> **Nota:** Este es el esqueleto del MVP-01. El código funcional llega en MVP-02 (Control Room) y MVP-03 (Bot Agent).
+Endpoints disponibles (MVP-02):
+
+| Método | Ruta | Descripción |
+|--------|------|-------------|
+| GET | `/health` | Estado del servicio |
+| GET | `/agents` | Listar agentes registrados |
+| POST | `/agents` | Registrar un agente |
+| GET | `/bots` | Listar catálogo de bots |
+| POST | `/bots` | Crear un bot |
+| GET | `/executions` | Listar ejecuciones |
+| POST | `/executions` | Crear una ejecución |
+| WS | `/ws/agent` | Canal WebSocket con Bot Agents |
+
+Documentación automática: http://localhost:8000/docs (Swagger/OpenAPI)
+
+> **Nota:** El código funcional del Control Room llega en MVP-02. El Bot Agent se implementa en MVP-03.
 
 ---
 
